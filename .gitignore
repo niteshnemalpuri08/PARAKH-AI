@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Runtime storage (datasets, trained models, PDF reports)
+storage/datasets/*
+!storage/datasets/.gitkeep
+storage/models/*
+!storage/models/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
