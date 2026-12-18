@@ -1,3 +1,9 @@
 # Sample Datasets for Testing PARAKH AI
 
 Store small, non-sensitive CSV/Excel test datasets here during development and faculty demonstrations (e.g., Student Performance, Sales, House Prices, Employee/Healthcare).
+
+## Available Datasets
+- `Student_performance_data.csv` — **2,392 rows × 15 columns** (`StudentID`, `Age`, `Gender`, `Ethnicity`, `ParentalEducation`, `StudyTimeWeekly`, `Absences`, `Tutoring`, `ParentalSupport`, `Extracurricular`, `Sports`, `Music`, `Volunteering`, `GPA`, `GradeClass`). Supports both **Regression** (`GPA`) and **Classification** (`GradeClass`).
+- `amazon_sales.csv` — **1,465 rows × 16 columns** (`product_id`, `product_name`, `category`, `discounted_price`, `actual_price`, `discount_percentage`, `rating`, `rating_count`, etc.). Great stress-test for **Data Cleaning** (currency symbols `₹`, `%` strings, comma-formatted numbers, and missing `rating_count` values) plus **Regression** (`rating` / `discounted_price`).
+- `healthcare_dataset.csv` — **55,500 rows × 15 columns** (`Name`, `Age`, `Gender`, `Blood Type`, `Medical Condition`, `Date of Admission`, `Doctor`, `Hospital`, `Insurance Provider`, `Billing Amount`, `Room Number`, `Admission Type`, `Discharge Date`, `Medication`, `Test Results`). Includes **534 exact duplicate rows**, mixed text casing (`Bobby JacksOn`), and date strings—ideal for **50k+ row performance**, **Duplicate Removal**, **Classification** (`Test Results`), and **Regression** (`Billing Amount`).
+- `agricultural_yield_train.csv` (**16,000 rows × 7 columns**) & `agricultural_yield_test.csv` (**4,000 rows × 7 columns**) — (`Soil_Quality`, `Seed_Variety`, `Fertilizer_Amount_kg_per_hectare`, `Sunny_Days`, `Rainfall_mm`, `Irrigation_Schedule`, `Yield_kg_per_hectare`). Clean continuous/binary dataset ideal for **Regression** (`Yield_kg_per_hectare`), **Binary Classification** (`Seed_Variety`), **What-If Simulation**, and **Batch Prediction** on holdout test rows.

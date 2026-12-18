@@ -13,15 +13,16 @@
 - [x] Document prioritized module breakdown in [MODULES.md](MODULES.md)
 - [x] Prepare initial repository folder structure (`backend/`, `frontend/`, `storage/`, `documentation/`)
 - [x] Initialize local Git repository (`main`)
-- [ ] Create GitHub remote repository and push initial commit
-- [ ] Collect 4+ test datasets (Student Performance, Sales, House Prices, Employee/Healthcare)
+- [x] Create GitHub remote repository and push initial commit (`origin/main`)
+- [x] Collect 4+ test datasets (`Student_performance_data.csv`, `amazon_sales.csv`, `healthcare_dataset.csv`, `agricultural_yield_train/test.csv`)
 
 ---
 
 ## Phase 2: UI/UX Design (Week 2)
-- [ ] Design dark-navy/charcoal SaaS wireframes (Landing, Login/Register, Overview, Data Workspace, AI Insights)
-- [x] Set up dark SaaS layout shell & sidebar navigation in React + Tailwind (`DashboardLayout.jsx`)
-- [ ] Build reusable UI components (`DataTable`, `MetricCard`, `FileDropzone`, `PlotlyChart`)
+- [x] Document unified dark cyber-glass design system in [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)
+- [x] Build Landing, Login, Register, and Overview dashboard shell (`SunTerrainCanvas`, `NetworkMeshCanvas`, `SeaShipCanvas`, `NinjaWipe`, `DashboardLayout.jsx`)
+- [x] Build reusable UI components (`DataTable`, `MetricCard`, `FileDropzone`, `PlotlyChart`, `SpotlightCard`)
+- [x] Build Data Workspace (`UploadDataset.jsx`), `VisualizationStudio.jsx`, and `AiInsights.jsx` UI screens
 
 ---
 
